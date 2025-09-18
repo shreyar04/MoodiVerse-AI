@@ -1,0 +1,28 @@
+POST http://localhost:2004/api/signup HTTP/1.1
+content-Type: application/json
+
+{
+    "email" : "random@example.com",
+    "password": "mypassword",
+    "username": "raha"
+}
+
+###
+POST http://localhost:2004/api/signup HTTP/1.1
+content-Type: application/json
+
+{
+    "email": "rawat@gmail.com",
+    "password" : "rawattest",
+    "username" : "rawat"
+}
+
+
+### 
+POST http://localhost:2004/api/login HTTP/1.1
+content-Type: application/json
+
+{
+    "email": "rawat@gmail.com",
+    "password" : "rawattest"
+}
